@@ -1,2 +1,2 @@
-# My-first-web
-this is my first web that I want to make 1 for a study
+<h1>Hello this is my page</h1>
+<p>I'm just a front end programmer</p>
